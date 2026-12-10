@@ -1,0 +1,24 @@
+﻿<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f3f5f9">
+  <title>World Clock</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <main class="app">
+    <header class="topbar"><div class="brand"><span class="brand-icon">◷</span><span>world clock</span></div><span class="top-note">TIME, ANYWHERE</span></header>
+    <section class="intro"><div class="eyebrow"><span></span> YOUR MOMENT, IN TIME</div><h1>A little more<br><em>in the moment.</em></h1><p>Wherever you are, know what time it is somewhere else.</p></section>
+    <section class="clock-card" aria-label="World clock">
+      <div class="card-head"><div><div class="label">CURRENT TIME IN</div><h2 id="place">Your local time</h2><p id="zone-name" class="zone-name"></p></div><div class="live"><span></span> LIVE</div></div>
+      <div class="clock-wrap"><div class="clock" role="img" aria-label="Analog clock"><div class="ticks" id="ticks"></div><div class="clock-center-label">WORLD CLOCK</div><div class="hand hour" id="hour"></div><div class="hand minute" id="minute"></div><div class="hand second" id="second"></div><div class="pin"></div></div></div>
+      <div class="time-details"><div><div class="digital" id="digital">--:--</div><div class="date" id="date"></div></div><div class="offset" id="offset"></div></div>
+    </section>
+    <section class="picker-card"><div class="picker-copy"><div class="picker-icon">⌕</div><div><h2>Explore another time zone</h2><p>Find a place and see its local time.</p></div></div><div class="search-area"><label for="search">LOCATION OR TIME ZONE</label><div class="input-wrap"><span aria-hidden="true">⌕</span><input id="search" type="text" placeholder="Search a city or country" autocomplete="off" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="options"><button id="clear" type="button" aria-label="Clear search">×</button></div><ul id="options" role="listbox" hidden></ul></div></section>
+    <footer><span>MADE FOR YOUR EVERYWHERE</span><span>Take your time. ✳</span></footer>
+  </main>
+</body>
+</html>
